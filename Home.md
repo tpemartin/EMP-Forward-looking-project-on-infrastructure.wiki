@@ -1,1 +1,1 @@
-Welcome to the EMP-Forward-looking-project-on-infrastructure wiki!
+此處記錄「前瞻基礎建設計劃」相關公開訊息。
